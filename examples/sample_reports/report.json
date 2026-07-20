@@ -1,0 +1,186 @@
+{
+  "root": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project",
+  "analyzed_files": 1,
+  "scan_time_seconds": 0.0094,
+  "severity_counts": {
+    "info": 7,
+    "warning": 13,
+    "error": 1
+  },
+  "files": [
+    {
+      "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+      "line_count": 80,
+      "issues": [
+        {
+          "rule": "too-many-parameters",
+          "message": "Function 'do_everything' has 6 parameters (max 5)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 12,
+          "severity": "warning",
+          "category": "size"
+        },
+        {
+          "rule": "todo-marker",
+          "message": "Development marker found: TODO",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 13,
+          "severity": "info",
+          "category": "comments"
+        },
+        {
+          "rule": "unused-import",
+          "message": "Import 'json' is never used",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 1,
+          "severity": "warning",
+          "category": "style"
+        },
+        {
+          "rule": "unused-import",
+          "message": "Import 'os' is never used",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 1,
+          "severity": "warning",
+          "category": "style"
+        },
+        {
+          "rule": "unused-import",
+          "message": "Import 'sys' is never used",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 1,
+          "severity": "warning",
+          "category": "style"
+        },
+        {
+          "rule": "bare-except",
+          "message": "Bare 'except:' clause catches all exceptions",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 21,
+          "severity": "error",
+          "category": "style"
+        },
+        {
+          "rule": "empty-except",
+          "message": "Empty except handler swallows an exception",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 21,
+          "severity": "warning",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Functiondef 'do_everything' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 12,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Classdef 'BigClass' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 30,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Functiondef 'duplicate_block' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 59,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Functiondef 'duplicate_block_copy' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 69,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Functiondef 'compute' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 79,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "missing-docstring",
+          "message": "Functiondef '__init__' is missing a docstring",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 31,
+          "severity": "info",
+          "category": "style"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 60,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 70,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 61,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 71,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 62,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 72,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 63,
+          "severity": "warning",
+          "category": "duplication"
+        },
+        {
+          "rule": "duplicate-code",
+          "message": "Duplicate block of 6 lines (seen 2 times)",
+          "path": "/data/data/com.termux/files/home/code-quality-analyzer/examples/bad_project/sample_module.py",
+          "line": 73,
+          "severity": "warning",
+          "category": "duplication"
+        }
+      ]
+    }
+  ]
+}
